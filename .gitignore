@@ -1,0 +1,15 @@
+node_modules/
+.next/
+out/
+.env
+.env.local
+.env*.local
+.env.development.local
+.env.test.local
+.env.production.local
+.turbo/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+coverage/
